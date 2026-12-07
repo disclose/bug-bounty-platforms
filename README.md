@@ -36,6 +36,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 
 | Platform Name | URL | Region | Twitter/X | Program Types | Has Leaderboard | Leaderboard URL | Public Programs URL |
 |---------------|-----|--------|-----------|---------------|-----------------|-----------------|---------------------|
+| ACN CSIRT Italia CVD | [https://www.acn.gov.it/portale/en/csirt-italia/cvd](https://www.acn.gov.it/portale/en/csirt-italia/cvd) | Italy | [@csirt_it](https://x.com/csirt_it) | Public | No | |  |
 | Australian Government VDP | [https://www.homeaffairs.gov.au](https://www.homeaffairs.gov.au) | Australia | | Public | No | | |
 | BSI CERT-Bund CVD | [https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | Germany | | Public | No | |  |
 | bugbounty.sa | [https://bugbounty.sa](https://bugbounty.sa) | Saudi Arabia | [@BugBountySA](https://x.com/BugBountySA) | Private | Yes | [https://bugbounty.sa/leaderboard](https://bugbounty.sa/leaderboard) | |
@@ -179,7 +180,6 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | Topcoder | [https://www.topcoder.com](https://www.topcoder.com) | USA | [@topcoder](https://x.com/topcoder) | Dev + Bug Bounty | Yes | [https://www.topcoder.com/statistics](https://www.topcoder.com/statistics) | [https://www.topcoder.com/opportunities/challenge](https://www.topcoder.com/opportunities/challenge) |
 | TrustLine | [https://www.trustline.sa](https://www.trustline.sa) | Saudi Arabia | [@trustlineSec](https://x.com/trustlineSec) | Private + Public | | | |
 | TumarOne | [https://tumar.one](https://tumar.one) | Kazakhstan | | Private + Public | Yes | [https://tumar.one/leaderboard](https://tumar.one/leaderboard) | [https://tumar.one/#for-bug-hunters](https://tumar.one/#for-bug-hunters) |
-| UzHunter | [https://uzhunter.com](https://uzhunter.com) | Uzbekistan | | | | | |
 | Vulbox | [https://vulbox.com](https://vulbox.com) | China | | Private + Public | Yes | [https://vulbox.com/top/season](https://vulbox.com/top/season) | [https://vulbox.com/projects/list](https://vulbox.com/projects/list) |
 | Vulnerability Lab | [https://vulnerability-lab.com](https://vulnerability-lab.com) | Germany | | Private + Public | Yes | [https://vulnerability-lab.com/hacktivity.php](https://vulnerability-lab.com/hacktivity.php) | [https://www.vulnerability-lab.com/list-of-bug-bounty-programs.php](https://www.vulnerability-lab.com/list-of-bug-bounty-programs.php) |
 | Vulnscope | [https://vulnscope.com](https://vulnscope.com) | Chile | [@vulnscope](https://x.com/vulnscope) | Private + Public | Yes | [https://vulnscope.com/hacker-ranking](https://vulnscope.com/hacker-ranking) | [https://vulnscope.com/programas](https://vulnscope.com/programas) |
