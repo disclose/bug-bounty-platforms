@@ -9,7 +9,7 @@
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/disclose/bug-bounty-platforms?color=5B3AB6&label=license" alt="CC0 1.0"></a>
 <a href="https://disclose.io/platforms/"><img src="https://img.shields.io/badge/browse-disclose.io%2Fplatforms-5B3AB6" alt="Browse at disclose.io/platforms"></a>
-<img src="https://img.shields.io/badge/tracked-127%2B%20platforms-5B3AB6" alt="127+ platforms tracked">
+<img src="https://img.shields.io/badge/tracked-129%2B%20platforms-5B3AB6" alt="129+ platforms tracked">
 <a href="https://github.com/disclose/bug-bounty-platforms/graphs/contributors"><img src="https://img.shields.io/github/contributors/disclose/bug-bounty-platforms?color=5B3AB6" alt="Contributors"></a>
 <a href="https://github.com/disclose/bug-bounty-platforms/edit/main/README.md"><img src="https://img.shields.io/badge/PRs-welcome-5B3AB6" alt="PRs welcome"></a>
 </p>
@@ -36,6 +36,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 
 | Platform Name | URL | Region | Twitter/X | Program Types | Has Leaderboard | Leaderboard URL | Public Programs URL |
 |---------------|-----|--------|-----------|---------------|-----------------|-----------------|---------------------|
+| ACN CSIRT Italia CVD | [https://www.acn.gov.it/portale/en/csirt-italia/cvd](https://www.acn.gov.it/portale/en/csirt-italia/cvd) | Italy | [@csirt_it](https://x.com/csirt_it) | Public | No | |  |
 | Australian Government VDP | [https://www.homeaffairs.gov.au](https://www.homeaffairs.gov.au) | Australia | | Public | No | | |
 | BSI CERT-Bund CVD | [https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | Germany | | Public | No | |  |
 | bugbounty.sa | [https://bugbounty.sa](https://bugbounty.sa) | Saudi Arabia | [@BugBountySA](https://x.com/BugBountySA) | Private | Yes | [https://bugbounty.sa/leaderboard](https://bugbounty.sa/leaderboard) | |
@@ -43,6 +44,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | CERT Polska Bug Bounty | [https://hack.cert.pl](https://hack.cert.pl) | Poland | [@CERT_Polska](https://x.com/CERT_Polska) | Public | No | |  |
 | CERT Polska CVD | [https://cert.pl/en/cvd/](https://cert.pl/en/cvd/) | Poland | [@CERT_Polska_en](https://x.com/CERT_Polska_en) | Public | No | | [https://cert.pl/en/cve/](https://cert.pl/en/cve/) |
 | CERT-In RVDCP | [https://www.cert-in.org.in/RVDCP.jsp](https://www.cert-in.org.in/RVDCP.jsp) | India | [@IndianCERT](https://x.com/IndianCERT) | Public | Yes | [https://www.cert-in.org.in/Hallof_Fame.jsp](https://www.cert-in.org.in/Hallof_Fame.jsp) | |
+| CERT.LV CVD | [https://cvd.cert.lv](https://cvd.cert.lv) | Latvia | [@certlv](https://x.com/certlv) | Public | No | | [https://cvd.cert.lv/programs](https://cvd.cert.lv/programs) |
 | CERT/CC VINCE | [https://www.kb.cert.org/vince/](https://www.kb.cert.org/vince/) | USA | | Public | No | |  |
 | CISA VDP Platform | [https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform](https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform) | USA | [@CISAgov](https://x.com/CISAgov) | Public | No | | |
 | DIVD | [https://www.divd.nl](https://www.divd.nl) | Netherlands | [@DIVDnl](https://x.com/DIVDnl) | Public | No | | |
@@ -179,7 +181,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | Topcoder | [https://www.topcoder.com](https://www.topcoder.com) | USA | [@topcoder](https://x.com/topcoder) | Dev + Bug Bounty | Yes | [https://www.topcoder.com/statistics](https://www.topcoder.com/statistics) | [https://www.topcoder.com/opportunities/challenge](https://www.topcoder.com/opportunities/challenge) |
 | TrustLine | [https://www.trustline.sa](https://www.trustline.sa) | Saudi Arabia | [@trustlineSec](https://x.com/trustlineSec) | Private + Public | | | |
 | TumarOne | [https://tumar.one](https://tumar.one) | Kazakhstan | | Private + Public | Yes | [https://tumar.one/leaderboard](https://tumar.one/leaderboard) | [https://tumar.one/#for-bug-hunters](https://tumar.one/#for-bug-hunters) |
-| UzHunter | [https://uzhunter.com](https://uzhunter.com) | Uzbekistan | | | | | |
+| VDP.DO | [https://vdp.do](https://vdp.do) | Dominican Republic | | Private + Public | Yes | [https://vdp.do/en/hall-of-fame](https://vdp.do/en/hall-of-fame) | [https://vdp.do/en/programs](https://vdp.do/en/programs) |
 | Vulbox | [https://vulbox.com](https://vulbox.com) | China | | Private + Public | Yes | [https://vulbox.com/top/season](https://vulbox.com/top/season) | [https://vulbox.com/projects/list](https://vulbox.com/projects/list) |
 | Vulnerability Lab | [https://vulnerability-lab.com](https://vulnerability-lab.com) | Germany | | Private + Public | Yes | [https://vulnerability-lab.com/hacktivity.php](https://vulnerability-lab.com/hacktivity.php) | [https://www.vulnerability-lab.com/list-of-bug-bounty-programs.php](https://www.vulnerability-lab.com/list-of-bug-bounty-programs.php) |
 | Vulnscope | [https://vulnscope.com](https://vulnscope.com) | Chile | [@vulnscope](https://x.com/vulnscope) | Private + Public | Yes | [https://vulnscope.com/hacker-ranking](https://vulnscope.com/hacker-ranking) | [https://vulnscope.com/programas](https://vulnscope.com/programas) |
