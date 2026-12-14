@@ -9,7 +9,7 @@
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/disclose/bug-bounty-platforms?color=5B3AB6&label=license" alt="CC0 1.0"></a>
 <a href="https://disclose.io/platforms/"><img src="https://img.shields.io/badge/browse-disclose.io%2Fplatforms-5B3AB6" alt="Browse at disclose.io/platforms"></a>
-<img src="https://img.shields.io/badge/tracked-128%2B%20platforms-5B3AB6" alt="128+ platforms tracked">
+<img src="https://img.shields.io/badge/tracked-129%2B%20platforms-5B3AB6" alt="129+ platforms tracked">
 <a href="https://github.com/disclose/bug-bounty-platforms/graphs/contributors"><img src="https://img.shields.io/github/contributors/disclose/bug-bounty-platforms?color=5B3AB6" alt="Contributors"></a>
 <a href="https://github.com/disclose/bug-bounty-platforms/edit/main/README.md"><img src="https://img.shields.io/badge/PRs-welcome-5B3AB6" alt="PRs welcome"></a>
 </p>
@@ -44,6 +44,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | CERT Polska Bug Bounty | [https://hack.cert.pl](https://hack.cert.pl) | Poland | [@CERT_Polska](https://x.com/CERT_Polska) | Public | No | |  |
 | CERT Polska CVD | [https://cert.pl/en/cvd/](https://cert.pl/en/cvd/) | Poland | [@CERT_Polska_en](https://x.com/CERT_Polska_en) | Public | No | | [https://cert.pl/en/cve/](https://cert.pl/en/cve/) |
 | CERT-In RVDCP | [https://www.cert-in.org.in/RVDCP.jsp](https://www.cert-in.org.in/RVDCP.jsp) | India | [@IndianCERT](https://x.com/IndianCERT) | Public | Yes | [https://www.cert-in.org.in/Hallof_Fame.jsp](https://www.cert-in.org.in/Hallof_Fame.jsp) | |
+| CERT.LV CVD | [https://cvd.cert.lv](https://cvd.cert.lv) | Latvia | [@certlv](https://x.com/certlv) | Public | No | | [https://cvd.cert.lv/programs](https://cvd.cert.lv/programs) |
 | CERT/CC VINCE | [https://www.kb.cert.org/vince/](https://www.kb.cert.org/vince/) | USA | | Public | No | |  |
 | CISA VDP Platform | [https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform](https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform) | USA | [@CISAgov](https://x.com/CISAgov) | Public | No | | |
 | DIVD | [https://www.divd.nl](https://www.divd.nl) | Netherlands | [@DIVDnl](https://x.com/DIVDnl) | Public | No | | |
