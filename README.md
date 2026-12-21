@@ -9,7 +9,7 @@
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/disclose/bug-bounty-platforms?color=5B3AB6&label=license" alt="CC0 1.0"></a>
 <a href="https://disclose.io/platforms/"><img src="https://img.shields.io/badge/browse-disclose.io%2Fplatforms-5B3AB6" alt="Browse at disclose.io/platforms"></a>
-<img src="https://img.shields.io/badge/tracked-129%2B%20platforms-5B3AB6" alt="129+ platforms tracked">
+<img src="https://img.shields.io/badge/tracked-130%2B%20platforms-5B3AB6" alt="130+ platforms tracked">
 <a href="https://github.com/disclose/bug-bounty-platforms/graphs/contributors"><img src="https://img.shields.io/github/contributors/disclose/bug-bounty-platforms?color=5B3AB6" alt="Contributors"></a>
 <a href="https://github.com/disclose/bug-bounty-platforms/edit/main/README.md"><img src="https://img.shields.io/badge/PRs-welcome-5B3AB6" alt="PRs welcome"></a>
 </p>
@@ -40,6 +40,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | Australian Government VDP | [https://www.homeaffairs.gov.au](https://www.homeaffairs.gov.au) | Australia | | Public | No | | |
 | BSI CERT-Bund CVD | [https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html](https://www.bsi.bund.de/EN/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html) | Germany | | Public | No | |  |
 | bugbounty.sa | [https://bugbounty.sa](https://bugbounty.sa) | Saudi Arabia | [@BugBountySA](https://x.com/BugBountySA) | Private | Yes | [https://bugbounty.sa/leaderboard](https://bugbounty.sa/leaderboard) | |
+| BugBounty.sd | [https://bugbounty.sd](https://bugbounty.sd) | Sudan | | Private | No | [https://bugbounty.sd/en/hall-of-fame](https://bugbounty.sd/en/hall-of-fame) | |
 | CCB Belgium CVD | [https://ccb.belgium.be/cert/vulnerability-reporting-ccb](https://ccb.belgium.be/cert/vulnerability-reporting-ccb) | Belgium | | Public | No | | |
 | CERT Polska Bug Bounty | [https://hack.cert.pl](https://hack.cert.pl) | Poland | [@CERT_Polska](https://x.com/CERT_Polska) | Public | No | |  |
 | CERT Polska CVD | [https://cert.pl/en/cvd/](https://cert.pl/en/cvd/) | Poland | [@CERT_Polska_en](https://x.com/CERT_Polska_en) | Public | No | | [https://cert.pl/en/cve/](https://cert.pl/en/cve/) |
