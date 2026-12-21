@@ -60,7 +60,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | Open Bug Bounty | [https://openbugbounty.org](https://openbugbounty.org) | Global | [@openbugbounty](https://x.com/openbugbounty) | Public | Yes | | [https://openbugbounty.org/bugbounty-list/](https://openbugbounty.org/bugbounty-list/) |
 | Qatar Bug Bounty | [https://bugbounty.qa](https://bugbounty.qa) | Qatar | | Private + Public | No | | |
 | Singapore GovTech VDP | [https://www.tech.gov.sg/report-vulnerability/](https://www.tech.gov.sg/report-vulnerability/) | Singapore | [@GovTechSG](https://x.com/GovTechSG) | Public | No | | |
-| Swiss NCSC Bug Bounty | [https://www.ncsc.admin.ch](https://www.ncsc.admin.ch) | Switzerland | | Public | No | | |
+| Swiss NCSC Bug Bounty | [https://www.bacs.admin.ch/en/bug-bounty-programme-to-increase-cyber-resilience-in-the-federal-administration](https://www.bacs.admin.ch/en/bug-bounty-programme-to-increase-cyber-resilience-in-the-federal-administration) | Switzerland | | Public | No | | |
 | Taiwan Vulnerability Note (TVN) | [https://www.twcert.org.tw/en/np-138-2.html](https://www.twcert.org.tw/en/np-138-2.html) | Taiwan | [@TWCERTCC](https://x.com/TWCERTCC) | Public | No | | [https://www.twcert.org.tw/en/lp-139-2.html](https://www.twcert.org.tw/en/lp-139-2.html) |
 | UAE National Bug Bounty | [https://bugbounty.ae](https://bugbounty.ae) | United Arab Emirates | | Private | | | |
 | UK NCSC VDP | [https://www.ncsc.gov.uk](https://www.ncsc.gov.uk) | UK | [@NCSC](https://x.com/NCSC) | Public | No | | |
@@ -69,7 +69,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 
 | Platform Name | URL | Region | Twitter/X | Program Types | Has Leaderboard | Leaderboard URL | Public Programs URL |
 |---------------|-----|--------|-----------|---------------|-----------------|-----------------|---------------------|
-| AuditOne | [https://auditone.io](https://auditone.io) | Europe | [@AuditOne_io](https://x.com/AuditOne_io) | Private + Public | Yes | [https://www.auditone.io/bounty-activity](https://www.auditone.io/bounty-activity) | [https://www.auditone.io/bug-bounty](https://www.auditone.io/bug-bounty) |
+| AuditOne | [https://www.auditone.io](https://www.auditone.io) | Europe | [@AuditOne_io](https://x.com/AuditOne_io) | Private + Public | Yes | [https://www.auditone.io/bounty-activity](https://www.auditone.io/bounty-activity) | [https://www.auditone.io/bug-bounty](https://www.auditone.io/bug-bounty) |
 | BugRap | [https://bugrap.io](https://bugrap.io) | | [@BugRap_Team](https://x.com/BugRap_Team) | Public | Yes | [https://bugrap.io/whiteHats](https://bugrap.io/whiteHats) | [https://bugrap.io/bounties](https://bugrap.io/bounties) |
 | Cantina | [https://cantina.xyz](https://cantina.xyz) | USA | [@Cantinaxyz](https://x.com/Cantinaxyz) | Private + Public | Yes | [https://cantina.xyz/leaderboard](https://cantina.xyz/leaderboard) | [https://cantina.xyz/competitions](https://cantina.xyz/competitions) |
 | CertiK Hunt | [https://hunt.certik.com](https://hunt.certik.com) | USA | [@CertiK](https://x.com/CertiK) | Private + Public | Yes | | [https://hunt.certik.com/explore](https://hunt.certik.com/explore) |
