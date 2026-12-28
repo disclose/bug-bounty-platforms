@@ -9,7 +9,7 @@
 <p>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/disclose/bug-bounty-platforms?color=5B3AB6&label=license" alt="CC0 1.0"></a>
 <a href="https://disclose.io/platforms/"><img src="https://img.shields.io/badge/browse-disclose.io%2Fplatforms-5B3AB6" alt="Browse at disclose.io/platforms"></a>
-<img src="https://img.shields.io/badge/tracked-130%2B%20platforms-5B3AB6" alt="130+ platforms tracked">
+<img src="https://img.shields.io/badge/tracked-134%2B%20platforms-5B3AB6" alt="134+ platforms tracked">
 <a href="https://github.com/disclose/bug-bounty-platforms/graphs/contributors"><img src="https://img.shields.io/github/contributors/disclose/bug-bounty-platforms?color=5B3AB6" alt="Contributors"></a>
 <a href="https://github.com/disclose/bug-bounty-platforms/edit/main/README.md"><img src="https://img.shields.io/badge/PRs-welcome-5B3AB6" alt="PRs welcome"></a>
 </p>
@@ -45,9 +45,12 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | CERT Polska Bug Bounty | [https://hack.cert.pl](https://hack.cert.pl) | Poland | [@CERT_Polska](https://x.com/CERT_Polska) | Public | No | |  |
 | CERT Polska CVD | [https://cert.pl/en/cvd/](https://cert.pl/en/cvd/) | Poland | [@CERT_Polska_en](https://x.com/CERT_Polska_en) | Public | No | | [https://cert.pl/en/cve/](https://cert.pl/en/cve/) |
 | CERT-In RVDCP | [https://www.cert-in.org.in/RVDCP.jsp](https://www.cert-in.org.in/RVDCP.jsp) | India | [@IndianCERT](https://x.com/IndianCERT) | Public | Yes | [https://www.cert-in.org.in/Hallof_Fame.jsp](https://www.cert-in.org.in/Hallof_Fame.jsp) | |
+| CERT.at CVD | [https://www.cert.at/en/services/report-vulnerability/](https://www.cert.at/en/services/report-vulnerability/) | Austria | | Public | No | |  |
 | CERT.LV CVD | [https://cvd.cert.lv](https://cvd.cert.lv) | Latvia | [@certlv](https://x.com/certlv) | Public | No | | [https://cvd.cert.lv/programs](https://cvd.cert.lv/programs) |
 | CERT/CC VINCE | [https://www.kb.cert.org/vince/](https://www.kb.cert.org/vince/) | USA | | Public | No | |  |
+| CIRCL CVD | [https://www.circl.lu/pub/coordinated-vulnerability-disclosure/](https://www.circl.lu/pub/coordinated-vulnerability-disclosure/) | Luxembourg | | Public | No | |  |
 | CISA VDP Platform | [https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform](https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform) | USA | [@CISAgov](https://x.com/CISAgov) | Public | No | | |
+| CISA VINCE-NT | [https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-cvd-program) | USA | [@CISAgov](https://x.com/CISAgov) | Public | No | |  |
 | DIVD | [https://www.divd.nl](https://www.divd.nl) | Netherlands | [@DIVDnl](https://x.com/DIVDnl) | Public | No | | |
 | HITCON ZeroDay | [https://zeroday.hitcon.org](https://zeroday.hitcon.org) | Taiwan | [@HacksInTaiwan](https://x.com/HacksInTaiwan) | Private + Public | No | | [https://zeroday.hitcon.org/bug-bounty/list](https://zeroday.hitcon.org/bug-bounty/list) |
 | INCIBE-CERT CVD | [https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy) | Spain | [@incibe_cert](https://x.com/incibe_cert) | Public | |  | |
@@ -57,6 +60,7 @@ Every platform lives in exactly **one** category section below. If a platform fi
 | NCSA Bug Bounty Programme | [https://hub.ncsa.gov.mv/resources/bug-bounty-program](https://hub.ncsa.gov.mv/resources/bug-bounty-program) | Maldives | | Public | Yes | [https://hub.ncsa.gov.mv/bug-bounty/hall-of-fame](https://hub.ncsa.gov.mv/bug-bounty/hall-of-fame) | |
 | NCSC-FI CVD | [https://www.kyberturvallisuuskeskus.fi/en/report](https://www.kyberturvallisuuskeskus.fi/en/report) | Finland | | Public | No | | |
 | NCSC-NL CVD | [https://www.ncsc.nl/contact/kwetsbaarheid-melden](https://www.ncsc.nl/contact/kwetsbaarheid-melden) | Netherlands | | Public | No | | |
+| NCSC-NZ CVD | [https://www.ncsc.govt.nz/report/how-to-report-a-vulnerability/](https://www.ncsc.govt.nz/report/how-to-report-a-vulnerability/) | New Zealand | | Public | No | |  |
 | NKSC Lithuania CVD | [https://www.nksc.lt/pranesti-spraga.html](https://www.nksc.lt/pranesti-spraga.html) | Lithuania | | Public | No | | |
 | Open Bug Bounty | [https://openbugbounty.org](https://openbugbounty.org) | Global | [@openbugbounty](https://x.com/openbugbounty) | Public | Yes | | [https://openbugbounty.org/bugbounty-list/](https://openbugbounty.org/bugbounty-list/) |
 | Qatar Bug Bounty | [https://bugbounty.qa](https://bugbounty.qa) | Qatar | | Private + Public | No | | |
